@@ -1,2 +1,2 @@
-* Adding the cart to an existing project
-* Configuring the cart
+* [Cart Setup & Install](https://github.com/xmmedia/xm_cart/wiki/XM-Cart-Setup-Install)
+* Cart Configuration Options
