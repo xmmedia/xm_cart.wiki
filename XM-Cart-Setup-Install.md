@@ -45,3 +45,5 @@ return array(
 );
 ```
 6. Add the `STRIPE_CONFIG` constant to each of the inits: `define('STRIPE_CONFIG', 'live');`
+
+Note: The public side of the cart requires functions in [`cl4.js`[(https://github.com/claerosystems/cl4docroot/blob/master/js/cl4.js) and [`ajax.js`](https://github.com/claerosystems/cl4docroot/blob/master/js/ajax.js) inside the CL4 library.
