@@ -1,7 +1,6 @@
 Adding the XM Cart to an existing Kohana/CL4/XM project/site:
 
 1. Add the module and docroot module as git submodules:
-
 ```bash
 #!/bin/bash
 # add the submodules
@@ -18,3 +17,5 @@ echo "-- module > XM Cart Docroot" &&
 cd ../../html/xm_cart && git checkout master && git pull && git checkout kohana_v3.3/master &&
 cd ../..
 ```
+2. Create the tables. Use the SQL from the [create.sql file](https://github.com/xmmedia/xm_cart/blob/kohana_v3.3/master/sql/create.sql). Likely put the SQL in a change script file.
+3. Add the admin menu to the menu inside the project (`application/views/base/header.php`). The menu can be found in [`views/base/header.php`](https://github.com/xmmedia/xm_cart/blob/kohana_v3.3/master/views/base/header.php) of the module.
