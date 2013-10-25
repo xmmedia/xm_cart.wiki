@@ -1,7 +1,6 @@
 With some configuration tweaks and view changes, the cart can be used to accept donations & gifts. Here are some of those configuration and view changes:
 
-`application/config/xm_cart.php`
-Add the following:
+In `application/config/xm_cart.php` add the following:
 ```php
 	'enable_shipping' => FALSE,
 	'enable_tax' => FALSE,
@@ -14,7 +13,7 @@ Add the following:
 	'continue_shopping_url' => '/donate',
 ```
 
-`application/messages/xm_cart.php`
+In `application/messages/xm_cart.php` add the following:
 ```php
 return array(
 	'customer_email_subject_donation' => 'Your donation to :company',
