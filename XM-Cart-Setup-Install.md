@@ -28,7 +28,10 @@ cd ../..
 <?php defined('SYSPATH') or die('No direct script access.');
 
 return array(
-	'administrator_email' => array('us@snowlightslove.ca', 'Darryl & Michelle'),
+	'administrator_email' => array(
+		'email' => 'us@snowlightslove.ca',
+		'name' => 'Darryl & Michelle',
+	),
 
 	'payment_processor_config' => array(
 		'stripe' => array(
