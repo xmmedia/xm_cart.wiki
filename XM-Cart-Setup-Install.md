@@ -30,8 +30,8 @@ cd ../..
 
 return array(
 	'administrator_email' => array(
-		'email' => 'us@snowlightslove.ca',
-		'name' => 'Darryl & Michelle',
+		'email' => 'email@example.com',
+		'name' => 'Cart Admin',
 	),
 
 	'payment_processor_config' => array(
