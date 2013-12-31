@@ -17,7 +17,7 @@ echo "-- module > XM Cart Docroot" &&
 cd ../../html/xm_cart && git checkout master && git pull && git checkout kohana_v3.3/master &&
 cd ../..
 ```
-2. Add the module to `bootstrap.php`:
+2. Add the module to the top of the module list in `bootstrap.php`:
 ```php
 'xm_cart'  => MODPATH . 'xm_cart',    // xm cart
 ```
