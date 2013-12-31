@@ -19,7 +19,8 @@ cd ../..
 ```
 2. Add the module to the top of the module list in `bootstrap.php`:
 ```php
-'xm_cart'  => MODPATH . 'xm_cart',    // xm cart
+<?php
+	'xm_cart'  => MODPATH . 'xm_cart',    // xm cart
 ```
 3. Create the tables. Use the SQL from [create.sql](https://github.com/xmmedia/xm_cart/blob/kohana_v3.3/master/sql/create.sql). Likely put the SQL in a change script file.
 4. Add the admin menu to the menu inside the project (`application/views/base/header.php`). The menu can be found in [`views/base/header.php`](https://github.com/xmmedia/xm_cart/blob/kohana_v3.3/master/views/base/header.php) of the module.
