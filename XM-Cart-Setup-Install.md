@@ -50,6 +50,64 @@ return array(
 ```
 6. Add the `STRIPE_CONFIG` constant to each of the inits: `define('STRIPE_CONFIG', 'live');`
 7. Add `cart_admin cart_admin` to the `$nav_items` and `$sub_nav_items` var lists in `_private.scss`.
+8. Add the cart pieces of the grunt config:
+```js
+// in uglify
+			xm_cart: {
+				files: {
+					'html/xm_cart/js/base.min.js':
+						[
+							'html/xm_cart/js/handlebars.js',
+							'html/xm_cart/js/underscore.js',
+							'html/xm_cart/js/backbone.js',
+							'html/xm_cart/js/jquery.form.js',
+							'html/xm_cart/js/base.js'
+						],
+					'html/xm_cart/js/private.min.js': 'html/xm_cart/js/private.js',
+					'html/xm_cart/js/public.min.js':
+						[
+							'html/xm_cart/js/public/bootstrap.js',
+							'html/xm_cart/js/public/models/order.js',
+							'html/xm_cart/js/public/models/order_product.js',
+							'html/xm_cart/js/public/models/total.js',
+							'html/xm_cart/js/public/collections/order_products.js',
+							'html/xm_cart/js/public/collections/totals.js',
+							'html/xm_cart/js/public/views/add_product.js',
+							'html/xm_cart/js/public/views/cart.js',
+							'html/xm_cart/js/public/views/cart_product.js',
+							'html/xm_cart/js/public/views/totals.js',
+							'html/xm_cart/js/public/views/checkout.js',
+							'html/xm_cart/js/public/router.js',
+							'html/xm_cart/js/public.js'
+						]
+				}
+			}
+
+// in compass
+			xm_cart: {
+				options: {
+					httpPath: '/',
+					cssDir: 'html/xm_cart/css',
+					sassDir: 'html/xm_cart/css/sass',
+					imagesDir: 'html/xm_cart/images',
+					httpImagesPath: '/xm_cart/images',
+					httpGeneratedImagesPath: '/xm_cart/images',
+					javascriptsDir: 'html/xm_cart/js',
+					httpJavascriptsPath: '/xm_cart/js',
+					outputStyle: 'compressed',
+					noLineComments: false,
+					importPath: 'html/xm/css/sass'
+				}
+			}
+
+// in autoprefixer
+			xm_cart: {
+				expand: true,
+				flatten: true,
+				src: 'html/xm_cart/css/*.css',
+				dest: 'html/xm_cart/css/'
+			}
+```
 
 Note: The public side of the cart requires functions in [`xm.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/xm.js) and [`ajax.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/ajax.js) inside the XM library. This can be done by adding the following to the top of `public.js`:
 ```javascript
