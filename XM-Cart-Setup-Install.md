@@ -107,9 +107,4 @@ return array(
 				dest: 'html/xm_cart/css/'
 			}
 ```
-
-Note: The public side of the cart requires functions in [`xm.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/xm.js) and [`ajax.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/ajax.js) inside the XM library. This can be done by adding the following to the top of `public.js`:
-```javascript
-//@codekit-prepend "../xm/js/xm.js";
-//@codekit-prepend "../xm/js/ajax.js";
-```
+Note: The public side of the cart requires functions in [`xm.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/xm.js) and [`ajax.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/ajax.js) inside the XM library. 
