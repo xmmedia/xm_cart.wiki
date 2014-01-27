@@ -1,5 +1,5 @@
 ### 20140126
 Additional Charges changes
 ```sql
-ALTER TABLE  `cart_additional_charge` ADD  `manual_flag` TINYINT( 1 ) UNSIGNED NOT NULL AFTER  `end`;
+ALTER TABLE  `cart_order_additional_charge` ADD  `quantity` SMALLINT UNSIGNED NOT NULL AFTER  `display_name`;
 ```
