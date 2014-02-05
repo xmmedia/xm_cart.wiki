@@ -58,6 +58,27 @@ return array(
 
 * Add `cart_admin cart_admin` to the `$nav_items` and `$sub_nav_items` var lists in `_private.scss`.
 
+* If you're planning to use https (recommended), you may want to add the following to your `.htaccess` to redirect the user to `https://` when accessing the checkout pages:
+
+```
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP_HOST} !^dev\.example\.com
+  RewriteRule ^(cart/checkout|cart/save_shipping|cart/save_final|cart/complete_order|cart/completed|cart/payment_failed|login) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,NE]
+```
+
+* If the dev site doesn't have an SSL certificate, you'll want to disable https on the dev site.
+
+```php
+<?php
+// add the following to your dev config
+define('CART_CHECKOUT_HTTPS', FALSE);
+// add the following to your production config
+define('CART_CHECKOUT_HTTPS', TRUE);
+
+// then in application/config/xm_cart.php add
+'checkout_https' => CART_CHECKOUT_HTTPS,
+```
+
 * Add the cart pieces of the grunt config:
 
 ```js
