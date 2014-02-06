@@ -63,7 +63,7 @@ return array(
 ```
   RewriteCond %{HTTPS} off
   RewriteCond %{HTTP_HOST} !^dev\.example\.com
-  RewriteRule ^(cart/checkout|cart/save_shipping|cart/save_final|cart/complete_order|cart/completed|cart/payment_failed|login) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,NE]
+  RewriteRule ^(cart/checkout|cart/save_shipping|cart/save_final|cart/complete_order|cart/completed|cart/payment_failed|login) https://www.example.com%{REQUEST_URI} [R=301,L,NE]
 ```
 
 * If the dev site doesn't have an SSL certificate, you'll want to disable https on the dev site.
