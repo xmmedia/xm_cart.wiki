@@ -1,3 +1,10 @@
+### 20140218
+Adding the cart order unique ID. Sets the unique ID on all existing orders to the record ID.
+```sql
+ALTER TABLE  `cart_order` ADD  `unique_id` CHAR( 40 ) NOT NULL AFTER  `expiry_date`;
+UPDATE `cart_order` SET `unique_id` = `id`;
+```
+
 ### 20140128
 Adding `donation_cart_flag` to `cart_order`.
 ```sql
