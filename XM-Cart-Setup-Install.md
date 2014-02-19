@@ -34,6 +34,8 @@ cd ../..
 <?php defined('SYSPATH') or die('No direct script access.');
 
 return array(
+	'salt' => '[cart salt]',
+
 	'administrator_email' => array(
 		'email' => 'email@example.com',
 		'name' => 'Cart Admin',
