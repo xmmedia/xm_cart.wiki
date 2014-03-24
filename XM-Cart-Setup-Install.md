@@ -99,16 +99,9 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 					'html/xm_cart/js/public.min.js':
 						[
 							'html/xm_cart/js/public/bootstrap.js',
-							'html/xm_cart/js/public/models/order.js',
-							'html/xm_cart/js/public/models/order_product.js',
-							'html/xm_cart/js/public/models/total.js',
-							'html/xm_cart/js/public/collections/order_products.js',
-							'html/xm_cart/js/public/collections/totals.js',
-							'html/xm_cart/js/public/views/add_product.js',
-							'html/xm_cart/js/public/views/cart.js',
-							'html/xm_cart/js/public/views/cart_product.js',
-							'html/xm_cart/js/public/views/totals.js',
-							'html/xm_cart/js/public/views/checkout.js',
+							'html/xm_cart/js/public/models/*.js',
+							'html/xm_cart/js/public/collections/*.js',
+							'html/xm_cart/js/public/views/*.js',
 							'html/xm_cart/js/public/router.js',
 							'html/xm_cart/js/public.js'
 						]
