@@ -132,6 +132,11 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 				src: 'html/xm_cart/css/*.css',
 				dest: 'html/xm_cart/css/'
 			}
+
+// watch: scripts: files
+'html/xm_cart/js/**/*.js'
+// watch: css: files
+'html/xm_cart/css/sass/**/*.scss'
 ```
 
 Note: The public side of the cart requires functions in [`xm.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/xm.js) and [`ajax.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/ajax.js) inside the XM library. 
