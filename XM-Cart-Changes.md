@@ -1,5 +1,5 @@
 ### 20140410
-The cart config is now on the completed pages. If Controller_XM_Cart::action_completed() has been overridden, the countries also need to be passed to the view.
+The cart config is now on the completed pages. If `Controller_XM_Cart::action_completed()` has been overridden, the countries also need to be passed to the view.
 ```php
 <?php echo View::factory('cart/config')->set($kohana_view_data); ?>
 ```
