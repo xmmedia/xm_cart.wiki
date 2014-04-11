@@ -1,3 +1,10 @@
+### 20140410
+The cart config is now on the completed pages. If Controller_XM_Cart::action_completed() has been overridden, the countries also need to be passed to the view.
+```php
+<?php echo View::factory('cart/config')->set($kohana_view_data); ?>
+```
+[Commit](/xmmedia/xm_cart/commit/a48404c763d49c4d633e9e4d908a64b0d1b58291)
+
 ### 20140218
 Adding the cart order unique ID. Sets the unique ID on all existing orders to the record ID. Also set the cookie salt in the cart config.
 ```sql
