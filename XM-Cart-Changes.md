@@ -1,3 +1,9 @@
+### 20140413
+Increasing the length of the ID field where the transaction ID is stored from Stripe.
+```sql
+ALTER TABLE  `cart_order_payment` CHANGE  `transaction_id`  `transaction_id` VARCHAR( 255 ) CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL;
+```
+
 ### 20140410
 The cart config is now on the completed pages. If `Controller_XM_Cart::action_completed()` has been overridden, the countries also need to be passed to the view.
 ```php
