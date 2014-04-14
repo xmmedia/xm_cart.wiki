@@ -1,3 +1,6 @@
+### 20140414
+Replaced the stripe config option for the charge description with `Model_Order::stripe_charge_description()`.
+
 ### 20140413
 Increasing the length of the ID field where the transaction ID is stored from Stripe.
 ```sql
