@@ -1,3 +1,6 @@
+### 20140518
+Separated the cart private JS files into 3 separate files: order, shipping and tax and put them inside the `admin` folder. This requires a change in `Gruntfile.js`.
+
 ### 20140414
 Replaced the stripe config option for the charge description with `Model_Order::stripe_charge_description()`. It defaults to `Payment for [order number]`.
 
