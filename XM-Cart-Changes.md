@@ -1,3 +1,9 @@
+### 20140520
+Remove the shipping `display_order` field since it's not going to be used. (Instead the cheapest shipping rate will be used.)
+```sql
+ALTER TABLE `cart_shipping` DROP `display_order`;
+```
+
 ### 20140518
 Separated the cart private JS files into 3 separate files: order, shipping and tax and put them inside the `admin` folder. This requires changing the `Gruntfile.js` to:
 ```js
