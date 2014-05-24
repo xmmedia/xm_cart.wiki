@@ -3,7 +3,7 @@ Added method to load the user's address from their account before checkout by ca
 [Commit](/xmmedia/xm_cart/commit/61652e638c4090489d31de6bee41e18592e15e6e)
 
 ### 20140523
-Order is reloaded from DB after calculating totals (`Model_Cart_Order::calculate_totals()`) to ensure we've got exactly what's in the DB, specifically the rounded values. Also force rounding the Stripe amount before sending to Stripe.   
+The order is reloaded from DB after calculating totals (`Model_Cart_Order::calculate_totals()`) to ensure we've got exactly what's in the DB, specifically the rounded values. Also force rounding the Stripe amount before sending to Stripe.   
 [Commit](/xmmedia/xm_cart/commit/90064f4bcf814e2da5fbb0d51b14e9889879fb0e)
 
 ### 20140520
@@ -37,7 +37,7 @@ ALTER TABLE  `cart_order_payment` CHANGE  `transaction_id`  `transaction_id` VAR
 The cart config is now on the completed pages. If `Controller_XM_Cart::action_completed()` has been overridden, the countries also need to be passed to the view.
 ```php
 <?php echo View::factory('cart/config')->set($kohana_view_data); ?>
-```
+```   
 [Commit](/xmmedia/xm_cart/commit/a48404c763d49c4d633e9e4d908a64b0d1b58291)
 
 ### 20140218
