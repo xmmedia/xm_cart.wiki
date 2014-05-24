@@ -1,3 +1,11 @@
+### 20140523
+Added method to load the user's address from their account before checkout by calling the method: `Cart::load_user_address($order)`   
+[Commit](/xmmedia/xm_cart/commit/61652e638c4090489d31de6bee41e18592e15e6e)
+
+### 20140523
+Order is reloaded from DB after calculating totals (`Model_Cart_Order::calculate_totals()`) to ensure we've got exactly what's in the DB, specifically the rounded values. Also force rounding the Stripe amount before sending to Stripe.   
+[Commit](/xmmedia/xm_cart/commit/90064f4bcf814e2da5fbb0d51b14e9889879fb0e)
+
 ### 20140520
 Remove the shipping `display_order` field since it's not going to be used. (Instead the cheapest shipping rate will be used.)
 ```sql
