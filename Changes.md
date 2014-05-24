@@ -1,3 +1,6 @@
+### 20140524
+Removed the "Empty Cart" link from the summary and adjusted some of the formatting within the summary.
+
 ### 20140523
 Added method to load the user's address from their account before checkout by calling the method: `Cart::load_user_address($order)`   
 [Commit](/xmmedia/xm_cart/commit/61652e638c4090489d31de6bee41e18592e15e6e)
