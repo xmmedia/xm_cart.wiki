@@ -1,5 +1,7 @@
 ### 20140524
-Removed the "Empty Cart" link from the summary and adjusted some of the formatting within the summary.
+* Added the cart view page, linked from the summary.
+* Removed the "Empty Cart" link from the summary and adjusted some of the formatting within the summary.
+* Other changes were also made to the links on the cart view and cart on the checkout page. These may need to be adjusted for donation carts.
 
 ### 20140523
 Added method to load the user's address from their account before checkout by calling the method: `Cart::load_user_address($order)`   
