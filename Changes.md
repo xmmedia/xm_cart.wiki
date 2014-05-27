@@ -1,3 +1,7 @@
+### 20140527
+Changed buttons throughout cart to `<button>` (from `<input type="button">`).  
+Also changed the headers on the checkout page to `<h3>` (from `<p><strong>`).
+
 ### 20140524
 * Added the cart view page, linked from the summary.
 * Removed the "Empty Cart" link from the summary and adjusted some of the formatting within the summary.
