@@ -1,3 +1,9 @@
+### 20140528
+Added 3 new config options related to logging in before checking out and registering after:
+* `offer_login` Default `TRUE`
+* `offer_register_after` Default `TRUE`
+* `register_uri` Default `/register`
+
 ### 20140527
 Changed buttons throughout cart to `<button>` (from `<input type="button">`).  
 Also changed the headers on the checkout page to `<h3>` (from `<p><strong>`).
