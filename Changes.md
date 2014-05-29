@@ -1,8 +1,8 @@
 ### 20140528
 Added 3 new config options related to logging in before checking out and registering after:
-* `offer_login` Default `TRUE`
-* `offer_register_after` Default `TRUE`
-* `register_uri` Default `/register`
+* `offer_login` Default `TRUE` – gives the user the option to login, register or continue as guest before the get to the checkout page.
+* `offer_register_after` Default `TRUE` – gives the user the option to register after they've checked out. The last order ID is stored in the session at `xm_cart.last_order_id` and can be loaded using `Cart::last_order()` to allow use of the values on a registration form.
+* `register_uri` Default `/register` – setting this to a falsy value will disable the registration option before checkout. The value is required for both the login and register after options.
 
 ### 20140527
 Changed buttons throughout cart to `<button>` (from `<input type="button">`).  
