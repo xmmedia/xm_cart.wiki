@@ -1,3 +1,52 @@
+### 20140530 - Adding Order Refunds & Cancellation
+Along with this addition of refunds and order cancel, the payment tables have been renamed to transaction, such as `cart_order_payment` to `cart_order_transaction`.
+```sql
+-- rename tables
+RENAME TABLE `cart_order_payment` TO `cart_order_transaction`;
+RENAME TABLE `cart_order_payment_log` TO `cart_order_transaction_log`;
+
+-- changes to tables
+-- add transaction type
+ALTER TABLE `cart_order_transaction` ADD `type` TINYINT( 2 ) UNSIGNED NOT NULL COMMENT '1 = Charge, 2 = Refund' AFTER `payment_processor`;
+-- change transaction status
+ALTER TABLE `cart_order_transaction` CHANGE `status` `status` TINYINT( 2 ) UNSIGNED NOT NULL COMMENT '1 = In Progress, 2 = Successful, 3 = Denied, 4 = Error';
+-- remove date refunded
+ALTER TABLE `cart_order_transaction` DROP `date_refunded`;
+-- add user id
+ALTER TABLE `cart_order_transaction` ADD `user_id` INT UNSIGNED NOT NULL AFTER `date_completed`;
+
+-- change transaction status
+ALTER TABLE `cart_order_transaction_log` CHANGE `status` `status` TINYINT( 2 ) UNSIGNED NOT NULL COMMENT '1 = In Progress, 2 = Successful, 3 = Denied, 4 = Error';
+-- changing field name for table name change
+ALTER TABLE `cart_order_transaction_log` CHANGE `cart_order_payment_id` `cart_order_transaction_id` INT( 10 ) UNSIGNED NOT NULL;
+
+-- removing amount paid from order
+ALTER TABLE `cart_order` DROP `amount_paid`;
+
+-- moving payment processor fee to transaction
+ALTER TABLE `cart_order` DROP `payment_processor_fee`;
+ALTER TABLE `cart_order_transaction` ADD `payment_processor_fee` DECIMAL( 10, 2 ) NOT NULL AFTER `amount`;
+
+-- adding refund total to order
+ALTER TABLE `cart_order` ADD `refund_total` DECIMAL( 10, 2 ) NOT NULL AFTER `grand_total`;
+
+-- tweaking some indexes
+ALTER TABLE `cart_order` DROP INDEX `status_id`,
+	ADD INDEX `status` ( `status` );
+ALTER TABLE `cart_order` DROP INDEX `date_expired`,
+	ADD INDEX `expiry_date` ( `expiry_date` );
+ALTER TABLE `cart_order` DROP INDEX `invoice`,
+	ADD INDEX `order_num` ( `order_num` );
+
+ALTER TABLE `cart_order_transaction` DROP INDEX `expiry_date`,
+	ADD INDEX `main` ( `expiry_date` , `cart_order_id` , `date_attempted` , `date_completed` ),
+	ADD INDEX `status_type` ( `cart_order_id` , `type` , `status` , `expiry_date` , `date_completed` );
+ALTER TABLE `cart_order_transaction_log` ADD INDEX ( `cart_order_transaction_id` , `timestamp` ) ;
+
+-- set all existing transactions to charge (ie, not refund)
+UPDATE `cart_order_transaction` SET `type` = 1; -- charge
+```
+
 ### 20140528
 Added 3 new config options related to logging in before checking out and registering after:
 * `offer_login` Default `TRUE` – gives the user the option to login, register or continue as guest before the get to the checkout page.
