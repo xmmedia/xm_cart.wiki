@@ -1,3 +1,6 @@
+### 20140531 - View Product Links in the Cart
+Added view products links in the cart. By default they'll go back the continue shopping URL.
+
 ### 20140531 - Adding Product Part Number & Photo
 Adding the option to have a part number and/or photo displays in the cart view and emails.
 ```sql
