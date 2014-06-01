@@ -6,7 +6,7 @@ ALTER TABLE `cart_product` ADD `part_number` VARCHAR( 20 ) NOT NULL AFTER `expir
 ALTER TABLE `cart_product` ADD `photo_filename` VARCHAR( 250 ) NOT NULL;
 
 -- pull the part number from the product table
--- **** GOOD CHANCE THIS ISN'T NEED ****
+-- **** GOOD CHANCE THIS ISN'T NEEDED ****
 UPDATE `cart_product`, `product`
 SET `cart_product`.`part_number` = `product`.`part_number`
 WHERE `cart_product`.`id` = `product`.`cart_product_id`;
