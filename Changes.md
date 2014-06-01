@@ -1,6 +1,7 @@
 ### 20140531 - Adding Product Part Number & Photo
 Adding the option to have a part number and/or photo displays in the cart view and emails.
 ```sql
+-- add the fields to the cart_product table
 ALTER TABLE `cart_product` ADD `part_number` VARCHAR( 20 ) NOT NULL AFTER `expiry_date`;
 ALTER TABLE `cart_product` ADD `photo_filename` VARCHAR( 250 ) NOT NULL;
 
