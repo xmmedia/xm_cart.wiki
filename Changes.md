@@ -3,7 +3,6 @@ The cart can now display the available inventory for each item. To enable, set `
 ```sql
 ALTER TABLE `cart_product` ADD `inventory_available` INT NOT NULL;
 ```   
-[Commit](/xmmedia/xm_cart/commit/14663e9d6bafde6f9c55df5162253e1bf22c996b)
 
 ### 20140531 - View Product Links in the Cart
 Added view products links in the cart. By default they'll go back the continue shopping URL.
