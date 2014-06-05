@@ -1,3 +1,10 @@
+### 20140605 - Inventory
+The cart can now display the available inventory for each item. To enable, set `'show_inventory'` to `TRUE` in the config and set `cart_product.inventory_available` to the quantity currently available.
+```sql
+ALTER TABLE `cart_product` ADD `inventory_available` INT NOT NULL;
+```   
+[Commit](/xmmedia/xm_cart/commit/14663e9d6bafde6f9c55df5162253e1bf22c996b)
+
 ### 20140531 - View Product Links in the Cart
 Added view products links in the cart. By default they'll go back the continue shopping URL.
 
