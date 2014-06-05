@@ -2,7 +2,8 @@
 The cart can now display the available inventory for each item. To enable, set `'show_inventory'` to `TRUE` in the config and set `cart_product.inventory_available` to the quantity currently available.
 ```sql
 ALTER TABLE `cart_product` ADD `inventory_available` INT NOT NULL;
-```   
+```
+If there's a need to warn customers regarding limited stock before checking out, the best place to do this is within `Cart::pre_checkout()`
 
 ### 20140531 - View Product Links in the Cart
 Added view products links in the cart. By default they'll go back the continue shopping URL.
