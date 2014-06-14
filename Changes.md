@@ -1,3 +1,6 @@
+### 20140613 - Salt & View Past Orders (Private Link)
+The ability to view past orders (any order that's comes after the update) has been added. Every email that gets sent out includes a link to view the order (minus the shipping & billing information when not logged in). To do this, the `salt` is now required in `application/config/xm_cart.php`.
+
 ### 20140605 - Inventory
 The cart can now display the available inventory for each item. To enable, set `'show_inventory'` to `TRUE` in the config and set `cart_product.inventory_available` to the quantity currently available.
 ```sql
