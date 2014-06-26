@@ -81,62 +81,78 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 'checkout_https' => CART_CHECKOUT_HTTPS,
 ```
 
-* Add the cart pieces of the grunt config:
+* Add the cart pieces of the Gulp config:
 
 ```js
-// in uglify
-			xm_cart: {
-				files: {
-					'html/xm_cart/js/base.min.js':
-						[
-							'html/xm_cart/js/handlebars.js',
-							'html/xm_cart/js/underscore.js',
-							'html/xm_cart/js/backbone.js',
-							'html/xm_cart/js/jquery.form.js',
-							'html/xm_cart/js/base.js'
-						],
-					'html/xm_cart/js/private.min.js': 'html/xm_cart/js/private.js',
-					'html/xm_cart/js/public.min.js':
-						[
-							'html/xm_cart/js/public/bootstrap.js',
-							'html/xm_cart/js/public/models/*.js',
-							'html/xm_cart/js/public/collections/*.js',
-							'html/xm_cart/js/public/views/*.js',
-							'html/xm_cart/js/public/router.js',
-							'html/xm_cart/js/public.js'
-						]
-				}
-			}
+// in paths.scripts
+		// xm cart module
+		{
+			dest : 'html/xm_cart/js',
+			destFile : 'base.min.js',
+			files :
+				[
+					'html/xm_cart/js/handlebars.js',
+					'html/xm_cart/js/underscore.js',
+					'html/xm_cart/js/backbone.js',
+					'html/xm_cart/js/jquery.form.js',
+					'html/xm_cart/js/base.js'
+				]
+		},
+		{
+			dest : 'html/xm_cart/js/admin/',
+			destFile : 'order.min.js',
+			files :
+				[
+					'html/xm_cart/js/admin/order.js'
+				]
+		},
+		{
+			dest : 'html/xm_cart/js/admin/',
+			destFile : 'shipping.min.js',
+			files :
+				[
+					'html/xm_cart/js/admin/shipping.js'
+				]
+		},
+		{
+			dest : 'html/xm_cart/js/admin/',
+			destFile : 'tax.min.js',
+			files :
+				[
+					'html/xm_cart/js/admin/tax.js'
+				]
+		},
+		{
+			dest : 'html/xm_cart/js/',
+			destFile : 'public.min.js',
+			files :
+				[
+					'html/xm_cart/js/public/bootstrap.js',
+					'html/xm_cart/js/public/models/*.js',
+					'html/xm_cart/js/public/collections/*.js',
+					'html/xm_cart/js/public/views/*.js',
+					'html/xm_cart/js/public/router.js',
+					'html/xm_cart/js/public.js'
+				]
+		}
 
-// in compass
-			xm_cart: {
-				options: {
-					httpPath: '/',
-					cssDir: 'html/xm_cart/css',
-					sassDir: 'html/xm_cart/css/sass',
-					imagesDir: 'html/xm_cart/images',
-					httpImagesPath: '/xm_cart/images',
-					httpGeneratedImagesPath: '/xm_cart/images',
-					javascriptsDir: 'html/xm_cart/js',
-					httpJavascriptsPath: '/xm_cart/js',
-					outputStyle: 'compressed',
-					noLineComments: false,
-					importPath: 'html/xm/css/sass'
-				}
+// in paths.styles
+		// xm cart module
+		{
+			src : 'html/xm_cart/css/sass/*.scss',
+			dest : 'html/xm_cart/css',
+			options : {
+				style: 'compressed',
+				loadPath: 'html/xm/css/sass'
 			}
+		}
 
-// in autoprefixer
-			xm_cart: {
-				expand: true,
-				flatten: true,
-				src: 'html/xm_cart/css/*.css',
-				dest: 'html/xm_cart/css/'
-			}
-
-// watch: scripts: files
-'html/xm_cart/js/**/*.js'
-// watch: css: files
-'html/xm_cart/css/sass/**/*.scss'
+// watch: add the following globs within watch
+'html/xm_cart/js/**'
+'html/xm_cart/css/sass/**'
+// so that it looks like:
+gulp.watch(['html/js/**', 'html/xm/js/**', 'html/xm_cart/js/**'], ['scripts']);
+gulp.watch(['html/css/sass/**', 'html/xm/css/sass/**', 'html/xm_cart/css/sass/**'], ['styles']);
 ```
 
 Note: The public side of the cart requires functions in [`xm.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/xm.js) and [`ajax.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/ajax.js) inside the XM library. 
