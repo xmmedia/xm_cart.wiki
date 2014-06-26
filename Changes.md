@@ -1,5 +1,5 @@
 ### 20140626 - Changing to Gulp
-See the [XM Module Change log](/xmmedia/kohana_module/wiki/Update-Change-Guide#20140626---changing-to-gulp--removing-compass) for the changes. The setup/config has the [exact data](/xmmedia/xm_cart/wiki/Setup-Install) to put in the `gulpfile.js`.
+See the [XM Module Change log](https://github.com/xmmedia/kohana_module/wiki/Update-Change-Guide#20140626---changing-to-gulp-removing-compass-sourcemaps) for the changes. The setup/config has the [exact data](/xmmedia/xm_cart/wiki/Setup-Install) to put in the `gulpfile.js`.
 
 ### 20140613 - Salt & View Past Orders (Private Link)
 The ability to view past orders (any order that's comes after the update) has been added. Every email that gets sent out includes a link to view the order (minus the shipping & billing information when not logged in). To do this, the `salt` is now required in `application/config/xm_cart.php`.
