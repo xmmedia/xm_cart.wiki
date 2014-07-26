@@ -143,7 +143,8 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 			dest : 'html/xm_cart/css',
 			options : {
 				style: 'compressed',
-				loadPath: 'html/xm/css/sass'
+				loadPath: 'html/xm/css/sass',
+				container : 'xm_cart_sass'
 			}
 		}
 
