@@ -24,14 +24,14 @@ ALTER TABLE `cart_product` ADD `photo_filename` VARCHAR( 250 ) NOT NULL;
 -- pull the part number from the product table
 -- **** GOOD CHANCE THIS ISN'T NEEDED ****
 UPDATE `cart_product`, `product`
-SET `cart_product`.`part_number` = `product`.`part_number`
-WHERE `cart_product`.`id` = `product`.`cart_product_id`;
+    SET `cart_product`.`part_number` = `product`.`part_number`
+    WHERE `cart_product`.`id` = `product`.`cart_product_id`;
 ```
 To disable the part number display: `'show_product_part_number' => FALSE`  
 To disable the photo display: `'show_product_photo' => FALSE`
 
 ### 20140530 - Adding Order Refunds & Cancellation
-Along with this addition of refunds and order cancel, the payment tables have been renamed to transaction, such as `cart_order_payment` to `cart_order_transaction`.
+Along with this addition of refunds and order cancel, the payment tables have been renamed to "transaction", such as `cart_order_payment` to `cart_order_transaction`.
 ```sql
 -- rename tables
 RENAME TABLE `cart_order_payment` TO `cart_order_transaction`;
