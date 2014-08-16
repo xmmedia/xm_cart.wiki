@@ -149,11 +149,11 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 		}
 
 // watch: add the following globs within watch
-'html/xm_cart/js/**'
-'html/xm_cart/css/sass/**'
+'html/xm_cart/js/src/**/*.js'
+'html/xm_cart/css/sass/**/*.scss'
 // so that it looks like:
-gulp.watch(['html/js/**', 'html/xm/js/**', 'html/xm_cart/js/**'], ['scripts']);
-gulp.watch(['html/css/sass/**', 'html/xm/css/sass/**', 'html/xm_cart/css/sass/**'], ['styles']);
+gulp.watch(['html/js/src/**/*.js', 'html/xm/js/src/**/*.js', 'html/xm_cart/js/src/**/*.js'], ['scripts']);
+gulp.watch(['html/css/sass/**/*.scss', 'html/xm/css/sass/**/*.scss', 'html/xm_cart/css/sass/**/*.scss'], ['styles']);
 ```
 
 Note: The public side of the cart requires functions in [`xm.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/xm.js) and [`ajax.js`](https://github.com/xmmedia/kohana_module_docroot/blob/kohana_v3.3/master/js/ajax.js) inside the XM library. 
