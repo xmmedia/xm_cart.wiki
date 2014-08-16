@@ -91,11 +91,11 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 			destFile : 'base.min.js',
 			files :
 				[
-					'html/xm_cart/js/handlebars.js',
-					'html/xm_cart/js/underscore.js',
-					'html/xm_cart/js/backbone.js',
-					'html/xm_cart/js/jquery.form.js',
-					'html/xm_cart/js/base.js'
+					'html/xm_cart/js/src/handlebars.js',
+					'html/xm_cart/js/src/underscore.js',
+					'html/xm_cart/js/src/backbone.js',
+					'html/xm_cart/js/src/jquery.form.js',
+					'html/xm_cart/js/src/base.js'
 				]
 		},
 		{
@@ -103,7 +103,7 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 			destFile : 'order.min.js',
 			files :
 				[
-					'html/xm_cart/js/admin/order.js'
+					'html/xm_cart/js/src/admin/order.js'
 				]
 		},
 		{
@@ -111,7 +111,7 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 			destFile : 'shipping.min.js',
 			files :
 				[
-					'html/xm_cart/js/admin/shipping.js'
+					'html/xm_cart/js/src/admin/shipping.js'
 				]
 		},
 		{
@@ -119,7 +119,7 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 			destFile : 'tax.min.js',
 			files :
 				[
-					'html/xm_cart/js/admin/tax.js'
+					'html/xm_cart/js/src/admin/tax.js'
 				]
 		},
 		{
@@ -127,12 +127,12 @@ define('CART_CHECKOUT_HTTPS', TRUE);
 			destFile : 'public.min.js',
 			files :
 				[
-					'html/xm_cart/js/public/bootstrap.js',
-					'html/xm_cart/js/public/models/*.js',
-					'html/xm_cart/js/public/collections/*.js',
-					'html/xm_cart/js/public/views/*.js',
-					'html/xm_cart/js/public/router.js',
-					'html/xm_cart/js/public.js'
+					'html/xm_cart/js/src/public/bootstrap.js',
+					'html/xm_cart/js/src/public/models/*.js',
+					'html/xm_cart/js/src/public/collections/*.js',
+					'html/xm_cart/js/src/public/views/*.js',
+					'html/xm_cart/js/src/public/router.js',
+					'html/xm_cart/js/src/public.js'
 				]
 		}
 
