@@ -3,6 +3,7 @@ Changed the following method names, all in `Model_Order`:
 * `calculate_shipping` to `apply_shipping`
 * `calculate_taxes` to `apply_taxes`
 * `calculate_additional_charges` to `apply_additional_charges`
+
 Because this makes more sense to actually what they are doing (they also calculate, but in the end, they apply the change directly to the sub total).
 
 ### 20140626 - Changing to Gulp
