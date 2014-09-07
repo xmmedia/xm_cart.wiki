@@ -1,3 +1,9 @@
+### 20140907 - Shipping/Tax/Additional Charges Methods Name Change
+Changed the following method names, all in `Model_Order`:
+* `calculate_shipping` to `apply_shipping`
+* `calculate_taxes` to `apply_taxes`
+* `calculate_additional_charges` to `apply_additional_charges`
+
 ### 20140626 - Changing to Gulp
 See the [XM Module Change log](https://github.com/xmmedia/kohana_module/wiki/Update-Change-Guide#20140626---changing-to-gulp-removing-compass-sourcemaps) for the changes. The setup/config has the [exact data](/xmmedia/xm_cart/wiki/Setup-Install) to put in the `gulpfile.js`.
 
