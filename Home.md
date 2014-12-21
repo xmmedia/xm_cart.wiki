@@ -1,4 +1,4 @@
-* [Cart Setup & Install](https://github.com/xmmedia/xm_cart/wiki/XM-Cart-Setup-Install)
-* [Cart Configuration Options](https://github.com/xmmedia/xm_cart/wiki/XM-Cart-Configuration-Options)
-* [Cart Customization](https://github.com/xmmedia/xm_cart/wiki/XM-Cart-Customization)
-* [Using the Cart for Donations or Gifts](https://github.com/xmmedia/xm_cart/wiki/XM-Cart-Donations)
+* [Cart Setup & Install](/xmmedia/xm_cart/wiki/Setup-Install)
+* [Cart Configuration Options](/xmmedia/xm_cart/wiki/Configuration-Options)
+* [Cart Customization](/xmmedia/xm_cart/wiki/Customization)
+* [Using the Cart for Donations or Gifts](/xmmedia/xm_cart/wiki/Donations)
