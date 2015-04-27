@@ -58,6 +58,8 @@ return array(
 
 * Add the `STRIPE_CONFIG` constant to each of the inits: `define('STRIPE_CONFIG', 'live');`
 
+* By default the ''spacer.gif'' file is no longer part of the template. If using the cart, the image is needed for the emails so you'll need to add/create one.
+
 * Add `cart_admin cart_admin` to the `$nav_items` and `$sub_nav_items` var lists in `_private.scss`.
 
 * If you're planning to use https (recommended), you may want to add the following to your `.htaccess` to redirect the user to `https://` when accessing the checkout pages:
