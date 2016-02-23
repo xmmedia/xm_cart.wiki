@@ -1,3 +1,25 @@
+### 20160222 - Adding Transfer Storage
+```sql
+CREATE TABLE `cart_transfer` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `transfer_id` varchar(255) COLLATE utf8_unicode_ci NOT NULL,
+  `date` date NOT NULL,
+  `data` longtext COLLATE utf8_unicode_ci NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `transfer_id` (`transfer_id`)
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+CREATE TABLE `cart_transfer_transaction` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `transfer_id` varchar(255) COLLATE utf8_unicode_ci NOT NULL,
+  `stripe_id` varchar(255) COLLATE utf8_unicode_ci NOT NULL,
+  `data` text COLLATE utf8_unicode_ci NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `transfer_id` (`transfer_id`),
+  KEY `stripe_id` (`stripe_id`)
+) ENGINE=MyISAM  DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+```
+
 ### 20140907 - Shipping/Tax/Additional Charges Methods Name Change
 Changed the following method names, all in `Model_Order`:
 * `calculate_shipping` to `apply_shipping`
